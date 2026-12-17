@@ -1,0 +1,15 @@
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\bin\Debug\net10.0\TypeSemantics.exe
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\bin\Debug\net10.0\TypeSemantics.deps.json
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\bin\Debug\net10.0\TypeSemantics.runtimeconfig.json
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\bin\Debug\net10.0\TypeSemantics.dll
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\bin\Debug\net10.0\TypeSemantics.pdb
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.AssemblyInfoInputs.cache
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.AssemblyInfo.cs
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.csproj.CoreCompileInputs.cache
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.sourcelink.json
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.dll
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\refint\TypeSemantics.dll
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.pdb
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\TypeSemantics.genruntimeconfig.cache
+C:\Users\tanuj.mishra\Desktop\1\DotNet_Backend_Learning_Setup\DotNet-Backend-Interview-Preparation\02-Exercises\01-CSharp-Foundations\TypeSemantics\obj\Debug\net10.0\ref\TypeSemantics.dll
