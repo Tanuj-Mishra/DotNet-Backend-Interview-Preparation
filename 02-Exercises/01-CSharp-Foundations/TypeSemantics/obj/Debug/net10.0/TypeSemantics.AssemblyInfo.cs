@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TypeSemantics")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9d3513424a62c7814a89dc8c409c1c1e5f367416")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2beae0d0131e64e3db009ab587acb6e63f01ca83")]
 [assembly: System.Reflection.AssemblyProductAttribute("TypeSemantics")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TypeSemantics")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

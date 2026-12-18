@@ -3,7 +3,7 @@
 This roadmap is topic-driven. Do not assign artificial calendar deadlines. Mark a topic complete only after understanding, independent practice and interview assessment.
 
 ## Phase 1 — C# and .NET foundations
-- [ ] C# types, value/reference semantics, nullable types
+- [X] C# types, value/reference semantics, nullable types
 - [ ] Arrays and collections: List, Dictionary, HashSet, Stack, Queue
 - [ ] Generics and generic constraints
 - [ ] IEnumerable, IEnumerator, yield and iteration
