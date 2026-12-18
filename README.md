@@ -43,10 +43,39 @@ Reference document for how we work through topics. Cycle 1 covers the whole map 
 
 ---
 
+## Topic Notes Format
+
+- One notes file per topic, named `NN-topic-slug.md` (for example `01-csharp-types-value-reference-nullable.md`).
+- Written in **Q&A format** and delivered **in one go** (What, When & Why, Basic How, Interview Check, Exercises, Gaps).
+- Cover the answers and try to say them aloud before reading.
+- Decision rules in "When & Why" are the priority section.
+
+---
+
 ## Exercise Rules
 
 1. **Exercise 1:** write from scratch, with no copying and no looking at references until stuck.
-2. **Exercise 2:** a variation of Exercise 1 (different data, constraint, or twist), so the pattern is reinforced rather than memorized.
+2. **Exercise 2:** a variation of Exercise 1's concept (different data, constraint, or twist), so the pattern is reinforced rather than memorized.
+3. **Stretch (optional):** one extra exercise, skipped if time is tight.
+
+## Exercise Delivery Plan
+
+Every exercise in a topic notes file has the same shape:
+
+| Part | Purpose |
+|------|---------|
+| **Task** | What to build, in a few lines |
+| **Constraints** | Rules such as "no copying" or "use only X" |
+| **Expected output** | Acceptance check, so "done" is objective |
+| **Check yourself** | One or two "explain why" questions |
+
+Workflow:
+
+1. **Attempt:** time box of 15-20 min per exercise, written locally (`dotnet new console`) or in dotnetfiddle.
+2. **Hints on request only**, in tiers: (1) nudge, (2) approach, (3) code skeleton. Ask for Hint 1 after 5 min stuck.
+3. **Review:** paste your code and I review it against the expected output and the "check yourself" questions.
+4. **Reference solution** is shown only after an honest attempt.
+5. **Log the result:** anything you could not do independently goes into "Gaps for Cycle 2".
 
 ---
 
@@ -93,6 +122,7 @@ Each topic also gets a short **"Gaps for Cycle 2"** note.
 
 | Topic | Cycle 1 Status | Date | Gaps for Cycle 2 |
 |-------|----------------|------|------------------|
+| Phase 1: C# types, value/reference semantics, nullable types | In progress (notes done, exercises and interview check pending) | 2026-12-18 | See Part 6 of `01-csharp-types-value-reference-nullable.md` |
 | _Topic name_ | _Not started / In progress / Completed (Breadth)_ | _YYYY-MM-DD_ | _Short note_ |
 
 ### Per-Topic Note Template
@@ -105,10 +135,3 @@ Each topic also gets a short **"Gaps for Cycle 2"** note.
 - Interview answer (60 sec):
 - Gaps for Cycle 2:
 ```
-
-## Start here
-1. Read `00-Tracking/roadmap.md`.
-2. Update `00-Tracking/topic-status.md` as topics progress.
-3. Create one daily log from `00-Tracking/templates/daily-log-template.md`.
-4. Record assessment results in `00-Tracking/assessment-scores.md`.
-5. Record unresolved questions in `00-Tracking/pending-questions.md`.
